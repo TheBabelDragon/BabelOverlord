@@ -1,0 +1,22 @@
+[package]
+name = "babel-plugin-spec"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Versioned BabelPlugin specification and manifest schemas for BabelOverlord"
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+serde_yaml = { workspace = true }
+thiserror = { workspace = true }
+uuid = { workspace = true }
+chrono = { workspace = true }
+schemars = { workspace = true }
+semver = { workspace = true }
+indexmap = { workspace = true }
+
+[dev-dependencies]
+pretty_assertions = "1.0"

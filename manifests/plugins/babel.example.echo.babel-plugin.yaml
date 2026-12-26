@@ -1,0 +1,40 @@
+spec_version: "0.1.0"
+metadata:
+  id: babel.example
+  version: "0.1.0"
+  name: "Example Echo Plugin"
+  description: "Reference plugin providing a simple echo capability for acceptance tests"
+  authors:
+    - TheBabelDragon
+  license: Apache-2.0
+  tags:
+    - example
+    - reference
+  subsystem: BabelOverlord
+provides:
+  - name: babel.example.echo
+    kind: transform
+    version: "0.1.0"
+    description: "Echoes the input message"
+    input_schema:
+      type: object
+      properties:
+        message:
+          type: string
+      required:
+        - message
+    output_schema:
+      type: object
+      properties:
+        echo:
+          type: string
+    required_permissions: []
+consumes: []
+dependencies: []
+execution_backends:
+  - wasm_wasi
+resource_limits:
+  max_memory_mb: 64
+  max_wall_time_ms: 5000
+artifacts: {}
+extensions: {}

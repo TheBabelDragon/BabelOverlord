@@ -1,0 +1,26 @@
+[package]
+name = "babel-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "CLI for BabelOverlord discovery, validation and inspection"
+repository.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "babel-overlord"
+path = "src/main.rs"
+
+[dependencies]
+babel-overlord = { workspace = true }
+babel-plugin-spec = { workspace = true }
+babel-registry = { workspace = true }
+babel-permission = { workspace = true }
+babel-trace = { workspace = true }
+clap = { workspace = true }
+serde_json = { workspace = true }
+serde_yaml = { workspace = true }
+anyhow = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
