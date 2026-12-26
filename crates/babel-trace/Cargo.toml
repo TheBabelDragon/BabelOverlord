@@ -1,0 +1,17 @@
+[package]
+name = "babel-trace"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Execution tracing and audit journal for BabelOverlord"
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+uuid = { workspace = true }
+chrono = { workspace = true }
+parking_lot = { workspace = true }
+indexmap = { workspace = true }

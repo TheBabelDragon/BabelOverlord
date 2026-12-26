@@ -1,0 +1,24 @@
+[package]
+name = "babel-workflow"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Minimal workflow composition engine for BabelOverlord"
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+babel-plugin-spec = { workspace = true }
+babel-capability = { workspace = true }
+babel-permission = { workspace = true }
+babel-trace = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+uuid = { workspace = true }
+async-trait = { workspace = true }
+indexmap = { workspace = true }
+tokio = { workspace = true }
+
+[dev-dependencies]
+tokio = { workspace = true }

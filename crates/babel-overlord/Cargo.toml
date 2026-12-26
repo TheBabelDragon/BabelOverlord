@@ -1,0 +1,32 @@
+[package]
+name = "babel-overlord"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Central agent-plugin and capability orchestration system for BabelStack"
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+babel-plugin-spec = { workspace = true }
+babel-capability = { workspace = true }
+babel-registry = { workspace = true }
+babel-permission = { workspace = true }
+babel-trace = { workspace = true }
+babel-workflow = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+serde_yaml = { workspace = true }
+thiserror = { workspace = true }
+anyhow = { workspace = true }
+uuid = { workspace = true }
+chrono = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+async-trait = { workspace = true }
+parking_lot = { workspace = true }
+semver = { workspace = true }
+indexmap = { workspace = true }
+
+[dev-dependencies]
+tokio = { workspace = true }
