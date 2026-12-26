@@ -9,6 +9,8 @@ members = [
     "crates/babel-workflow",
     "crates/babel-overlord",
     "crates/babel-cli",
+    "crates/babel-transport",
+    "crates/babel-coord",
 ]
 default-members = ["crates/babel-cli", "crates/babel-overlord"]
 
@@ -46,3 +48,5 @@ babel-permission = { path = "crates/babel-permission" }
 babel-trace = { path = "crates/babel-trace" }
 babel-workflow = { path = "crates/babel-workflow" }
 babel-overlord = { path = "crates/babel-overlord" }
+babel-transport = { path = "crates/babel-transport" }
+babel-coord = { path = "crates/babel-coord" }

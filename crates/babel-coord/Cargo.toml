@@ -1,0 +1,21 @@
+[package]
+name = "babel-coord"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Agent coordination abstraction for BabelOverlord (GLP optional)"
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+uuid = { workspace = true }
+chrono = { workspace = true }
+async-trait = { workspace = true }
+parking_lot = { workspace = true }
+tokio = { workspace = true }
+
+[dev-dependencies]
+tokio = { workspace = true }
