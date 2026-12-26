@@ -1,0 +1,21 @@
+[package]
+name = "babel-capability"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Typed capability interfaces and invocation contracts for BabelOverlord"
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+babel-plugin-spec = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+uuid = { workspace = true }
+async-trait = { workspace = true }
+schemars = { workspace = true }
+semver = { workspace = true }
+
+[dev-dependencies]
+tokio = { workspace = true }

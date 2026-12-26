@@ -1,0 +1,48 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/babel-plugin-spec",
+    "crates/babel-capability",
+    "crates/babel-registry",
+    "crates/babel-permission",
+    "crates/babel-trace",
+    "crates/babel-workflow",
+    "crates/babel-overlord",
+    "crates/babel-cli",
+]
+default-members = ["crates/babel-cli", "crates/babel-overlord"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+repository = "https://github.com/TheBabelDragon/BabelOverlord"
+authors = ["TheBabelDragon"]
+rust-version = "1.75"
+
+[workspace.dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+serde_yaml = "0.9"
+thiserror = "1.0"
+anyhow = "1.0"
+uuid = { version = "=1.11.0", features = ["v4", "serde"] }
+getrandom = "=0.2.15"
+chrono = { version = "0.4", features = ["serde"] }
+tokio = { version = "=1.40.0", features = ["rt-multi-thread", "macros", "sync", "time"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
+clap = { version = "=4.4.18", features = ["derive"] }
+schemars = { version = "=0.8.21", features = ["chrono", "uuid1"] }
+semver = { version = "1.0", features = ["serde"] }
+indexmap = { version = "=2.2.6", features = ["serde"] }
+async-trait = "0.1"
+parking_lot = "0.12"
+
+babel-plugin-spec = { path = "crates/babel-plugin-spec" }
+babel-capability = { path = "crates/babel-capability" }
+babel-registry = { path = "crates/babel-registry" }
+babel-permission = { path = "crates/babel-permission" }
+babel-trace = { path = "crates/babel-trace" }
+babel-workflow = { path = "crates/babel-workflow" }
+babel-overlord = { path = "crates/babel-overlord" }
