@@ -1,0 +1,20 @@
+[package]
+name = "babel-permission"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Default-deny permission engine for BabelOverlord"
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+babel-plugin-spec = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+uuid = { workspace = true }
+chrono = { workspace = true }
+parking_lot = { workspace = true }
+
+[dev-dependencies]
+pretty_assertions = "1.0"
