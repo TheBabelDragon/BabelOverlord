@@ -8,7 +8,7 @@ pub struct CapabilityDescriptor {
     pub version: String,
     pub kind: CapabilityKind,
     pub plugin_id: String,
-    pub description: String,
+    pub description: Option<String>,
     pub required_permissions: Vec<PermissionRequirement>,
     pub input_schema: Option<serde_json::Value>,
     pub output_schema: Option<serde_json::Value>,
